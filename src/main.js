@@ -17,7 +17,7 @@ document.querySelector('#app').innerHTML = `
 
     <h1 class="hero-name">
       Alvaro<br>
-      <span>Leguizamon</span>
+      <span>Perez</span>
     </h1>
 
     <p class="hero-subtitle">Web Developer</p>
@@ -85,7 +85,7 @@ document.querySelector('#app').innerHTML = `
 
   <!-- Footer -->
   <footer>
-    <p class="footer-text">© 2026 Alvaro Leguizamon. Construido con Vite + Vanilla JS.</p>
+    <p class="footer-text">© 2026 Alvaro Perez. Construido con Vite + Vanilla JS.</p>
     <ul class="footer-links">
       <li><a href="https://github.com" target="_blank" rel="noopener">GitHub</a></li>
       <li><a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a></li>
